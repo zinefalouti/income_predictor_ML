@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Income Prediction</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <div>
+                <h1>Income Predictor</h1>
+                <p>Machine Learning Regression Model</p>
+            </div>
+        </header>
+
+        <section class="card">
+
+            <div class="section-heading">
+                <h2>Personal Information</h2>
+                <p>Enter the following information to estimate income.</p>
+            </div>
+
+            <form id="predictionForm">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="weight">Weight</label>
+                        <input type="number" id="weight" step="any" value="70" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="agegap">Age Gap</label>
+                        <input type="number" id="agegap" step="any" value="5" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="gender">Gender</label>
+                        <input type="number" id="gender" step="any" value="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="education">Education</label>
+                        <input type="number" id="education" step="any" value="3" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="work_ref">Work Reference</label>
+                        <input type="number" id="work_ref" step="any" value="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="total_hour">Total Hours</label>
+                        <input type="number" id="total_hour" step="any" value="40" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="immigrant">Immigrant</label>
+                        <input type="number" id="immigrant" step="any" value="0" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="marital_status">Marital Status</label>
+                        <input type="number" id="marital_status" step="any" value="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="province">Province</label>
+                        <input type="number" id="province" step="any" value="2" required>
+                    </div>
+
+                </div>
+
+                <button type="submit" id="predictButton">
+                    Predict Income
+                </button>
+
+            </form>
+
+            <div id="loading" class="loading hidden">
+                Calculating prediction...
+            </div>
+
+            <div id="result" class="result hidden">
+                <span>Predicted Annual Income</span>
+                <h2 id="predictedIncome">$0.00</h2>
+                <p>CAD</p>
+            </div>
+
+            <div id="error" class="error hidden"></div>
+
+        </section>
+
+        <footer>
+            Income Prediction · Powered by Machine Learning
+        </footer>
+
+    </main>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
